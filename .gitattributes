@@ -1,2 +1,6 @@
 # 统一使用 LF 换行，避免 Windows / macOS 协作时换行符反复变动
 * text=auto eol=lf
+
+# 例外：批处理文件必须保持 CRLF，否则 cmd 解析会错行
+*.bat text eol=crlf
+*.cmd text eol=crlf
