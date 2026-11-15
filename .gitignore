@@ -24,6 +24,8 @@ assets/
 __pycache__/
 *.pyc
 .mplcache/
+# 本地虚拟环境（依赖清单见 requirements.txt）
+.venv/
 运行实验.bat
 push_helper.ps1
 # ---- Verilog 仿真产物 ----
